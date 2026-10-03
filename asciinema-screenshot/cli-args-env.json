@@ -1,0 +1,24 @@
+{
+  "name": "asciinema-screenshot",
+  "description": "Read asciinema ndjson, render terminal frames to directory",
+  "options": [
+    {
+      "name": "input",
+      "type": "string",
+      "description": "Path to asciinema v2 ndjson file",
+      "env": "ASCIIEMA_INPUT"
+    },
+    {
+      "name": "output-dir",
+      "type": "string",
+      "description": "Directory to write frame files",
+      "env": "ASCIIEMA_OUTPUT_DIR",
+      "default": "./frames"
+    },
+    {
+      "name": "tarball",
+      "type": "flag",
+      "description": "Also create tarball of output directory"
+    }
+  ]
+}

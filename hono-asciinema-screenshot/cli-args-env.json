@@ -1,0 +1,20 @@
+{
+  "name": "hono-asciinema-screenshot",
+  "description": "Asciinema screenshot server - reads asciinema ndjson, renders terminal frames, serves tarball",
+  "options": [
+    {
+      "name": "port",
+      "type": "number",
+      "description": "TCP port to listen on",
+      "env": "PORT",
+      "default": 8080
+    },
+    {
+      "name": "frames-dir",
+      "type": "string",
+      "description": "Directory for storing frame output and tarballs",
+      "env": "FRAMES_DIR",
+      "default": "/tmp/asciinema-frames"
+    }
+  ]
+}

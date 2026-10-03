@@ -1,0 +1,12 @@
+{
+  "version": "0.0.0",
+  "license": "Unlicense",
+  "imports": {
+    "@scope/cli-args-env": "jsr:@scope/cli-args-env@^0",
+    "@scope/asciinema-screenshot-common": "jsr:@scope/asciinema-screenshot-common@^0",
+    "@scope/asciinema-screenshot-terminal": "jsr:@scope/asciinema-screenshot-terminal@^0"
+  },
+  "compile": {
+    "include": ["cli-args-env.json", "config.json"]
+  }
+}

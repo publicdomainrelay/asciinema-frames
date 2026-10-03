@@ -1,0 +1,61 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@hono/hono@4": "4.12.24",
+    "jsr:@std/cli@^1.0.15": "1.0.30"
+  },
+  "jsr": {
+    "@hono/hono@4.12.24": {
+      "integrity": "a74a40f06ae6704ddd0e8e576f6da9d34666c3e1e0f5412a2c1ff800ffd092f4"
+    },
+    "@std/cli@1.0.30": {
+      "integrity": "769446536522d0417d7127ebcabcafac1ab0ce6766d0eb3fca1d36326fe98d13"
+    }
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@hono/hono@4",
+      "jsr:@std/assert@^1.0.19",
+      "jsr:@std/cli@^1.0.15"
+    ],
+    "members": {
+      "asciinema-screenshot": {
+        "dependencies": [
+          "jsr:@scope/asciinema-screenshot-common@0",
+          "jsr:@scope/asciinema-screenshot-terminal@0",
+          "jsr:@scope/cli-args-env@0"
+        ]
+      },
+      "hono-asciinema-screenshot": {
+        "dependencies": [
+          "jsr:@scope/asciinema-screenshot-common@0",
+          "jsr:@scope/cli-args-env@0",
+          "jsr:@scope/hono-factory-asciinema-screenshot-terminal@0"
+        ]
+      },
+      "lib/abc/asciinema-screenshot": {
+        "dependencies": [
+          "jsr:@scope/asciinema-screenshot-common@0"
+        ]
+      },
+      "lib/asciinema-screenshot-terminal": {
+        "dependencies": [
+          "jsr:@scope/asciinema-screenshot-abc@0",
+          "jsr:@scope/asciinema-screenshot-common@0"
+        ]
+      },
+      "lib/common/cli-args-env": {
+        "dependencies": [
+          "jsr:@std/cli@^1.0.15"
+        ]
+      },
+      "lib/hono-factory-asciinema-screenshot-terminal": {
+        "dependencies": [
+          "jsr:@hono/hono@4",
+          "jsr:@scope/asciinema-screenshot-common@0",
+          "jsr:@scope/asciinema-screenshot-terminal@0"
+        ]
+      }
+    }
+  }
+}

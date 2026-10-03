@@ -1,0 +1,17 @@
+{
+  "nodeModulesDir": "auto",
+  "workspace": [
+    "./lib/common/asciinema-screenshot",
+    "./lib/common/cli-args-env",
+    "./lib/abc/asciinema-screenshot",
+    "./lib/asciinema-screenshot-terminal",
+    "./lib/hono-factory-asciinema-screenshot-terminal",
+    "./hono-asciinema-screenshot",
+    "./asciinema-screenshot"
+  ],
+  "imports": {
+    "@std/assert": "jsr:@std/assert@^1.0.19",
+    "@std/cli": "jsr:@std/cli@^1.0.15",
+    "@hono/hono": "jsr:@hono/hono@^4"
+  }
+}
