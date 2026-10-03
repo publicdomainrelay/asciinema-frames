@@ -1,0 +1,9 @@
+{
+  "name": "@scope/asciinema-screenshot-abc",
+  "version": "0.0.0",
+  "license": "Unlicense",
+  "exports": "./mod.ts",
+  "imports": {
+    "@scope/asciinema-screenshot-common": "jsr:@scope/asciinema-screenshot-common@^0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "@scope/hono-factory-asciinema-screenshot-terminal",
+  "version": "0.0.0",
+  "license": "Unlicense",
+  "exports": "./mod.ts",
+  "imports": {
+    "@scope/asciinema-screenshot-common": "jsr:@scope/asciinema-screenshot-common@^0",
+    "@scope/asciinema-screenshot-terminal": "jsr:@scope/asciinema-screenshot-terminal@^0",
+    "@hono/hono": "jsr:@hono/hono@^4"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@scope/cli-args-env",
+  "version": "0.0.0",
+  "license": "Unlicense",
+  "exports": "./mod.ts",
+  "imports": {
+    "@std/cli": "jsr:@std/cli@^1.0.15"
+  }
+}
